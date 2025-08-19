@@ -1,0 +1,45 @@
+.newVideo{
+  display: flex;              /* 水平排列 */
+  justify-content: space-between; /* 左右兩邊 */
+  padding: 10px 20px;
+  background-color: #373636;  /* 深色背景 (可換成你的頻道風格色) */
+  color: white;
+  position : sticky;           /* 滾動時固定在最上面 */
+  top: 0;
+  z-index: 1000;
+  right: 0%;
+  left: 0%;
+}
+
+.leftBar{
+  position: relative;
+  text-align: start;
+  margin: 30px;
+}
+
+.leftBar h2{
+  font-size:30px;
+  color: white; /* 文字顏色 */ 
+}
+
+.leftBar h3{
+  font-size:30px;
+  color: white; /* 文字顏色 */ 
+}
+
+.video {
+  position: relative;
+  margin: 30px;
+  width: 50%;        /* 佔滿父容器 */
+  padding-bottom: 30%; /* 高度比例 = 16:9 (315/560 ≈ 0.5625) */
+  height: 0;          /* 高度交給 padding 控制 */
+  overflow: hidden;
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;   /* 跟著容器自適應 */
+  height: 100%;
+}

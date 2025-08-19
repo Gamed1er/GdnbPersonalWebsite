@@ -1,0 +1,52 @@
+/* 導覽列整體樣式 */
+.navbar {
+  display: flex;              /* 水平排列 */
+  justify-content: space-between; /* 左右兩邊 */
+  align-items: center;        /* 垂直置中 */
+  padding: 10px 20px;
+  background-color: #0f4f21;  /* 深色背景 (可換成你的頻道風格色) */
+  color: white;
+  position : sticky;           /* 滾動時固定在最上面 */
+  top: 0;
+  z-index: 1000;
+  right: 0%;
+  left: 0%;
+}
+
+/* 左邊 Logo */
+.logo img {
+  height: 40px;   /* 控制圖片大小 */
+}
+
+.logo {
+  display:flex;
+  flex-wrap:nowrap;
+}
+
+.logo h1{
+  text-align: left;
+  vertical-align:top;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 25px;
+  font-size: 25px;
+}
+
+/* 導覽清單 */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;      /* 每個選單間距 */
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,10 @@
+.cover {
+  display: flex;
+  justify-content: center; /* 水平置中 */
+  right: 0%;
+  left: 0%;
+}
+
+.cover img {
+  width: 100%;   /* 改成和 Navbar 相同的寬度 */
+}
