@@ -1,10 +1,15 @@
+.interval{
+  position: relative;
+  height: 10px;
+  background-color: black;
+}
+
 .newVideo{
   display: flex;              /* 水平排列 */
   justify-content: space-between; /* 左右兩邊 */
   padding: 10px 20px;
   background-color: #373636;  /* 深色背景 (可換成你的頻道風格色) */
   color: white;
-  position : sticky;           /* 滾動時固定在最上面 */
   top: 0;
   z-index: 1000;
   right: 0%;
